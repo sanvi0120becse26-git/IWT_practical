@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Profile</title>
+    <style>
+        /* Element Selector */
+        p {
+            color: blue;
+            font-size: 16px;
+        }
+        /* Class Selector */
+        .student {
+            color: green;
+            font-weight: bold;
+        }
+        /* ID Selector */
+        #name {
+            color: red;
+            font-size: 24px;
+        }
+        /* Attribute Selector */
+        input[type="text"] {
+            background-color: lightyellow;
+            border: 2px solid orange;
+        }
+        /* Combined Selector */
+        h2, h3 {
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        /* Specificity Demonstration */
+        p {
+            color: blue;
+        }
+        .highlight {
+            color: purple;
+        }
+        #special {
+            color: crimson;
+        }
+        /* Inheritance */
+        body {
+            font-family: Verdana, sans-serif;
+            color: darkblue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Profile</h1>
+    <h2 id="name">Student Name: Sanvi Tanwar</h2>
+    <p class="student">
+        Course: B.Tech CSE
+    </p>
+    <p class="highlight" id="special">
+        This paragraph demonstrates CSS specificity.
+    </p>
+    <h3>Student Details</h3>
+    <p>College: Chitkara University</p>
+    <p>Year: First Year</p>
+    <label for="email">Email:</label>
+    <input type="text" id="email" placeholder="Enter your email">
+</body>
+</html>
+
+ 

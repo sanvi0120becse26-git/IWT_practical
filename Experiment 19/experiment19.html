@@ -1,0 +1,125 @@
+: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+	 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+</head>
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="#">Student Portal</a>
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu"
+                    aria-controls="navbarMenu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Notices</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Profile</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container my-4">
+        <h1 class="text-primary mb-4">Student Dashboard</h1>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">
+                            My Courses
+                        </h5>
+                        <p class="card-text">
+                            View your enrolled courses and subjects.
+                        </p>
+                        <button class="btn btn-primary">
+                            View Courses
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">
+                            Attendance
+                        </h5>
+                        <p class="card-text">
+                            Check your attendance records.
+                        </p>
+                        <button class="btn btn-success">
+                            View Attendance
+                        </button>
+                    </div>
+                </div>
+            </div>
+        <div class="row mt-5">
+            <div class="col-md-6 mx-auto">
+                <div class="card shadow-sm">
+                    <div class="card-header bg-primary text-white">
+                        Student Login
+                    </div>
+                    <div class="card-body">
+                        <form>
+                            <div class="mb-3">
+                                <label for="username"
+                                       class="form-label">
+                                    Username
+                                </label>
+                                <input type="text"
+                                       class="form-control"
+                                       id="username"
+                                       placeholder="Enter username"
+                                       required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="password"
+                                       class="form-label">
+                                    Password
+                                </label>
+                                <input type="password"
+                                       class="form-control"
+                                       id="password"
+                                       placeholder="Enter password"
+                                       required>
+                            </div>
+                            <button type="submit"
+                                    class="btn btn-primary">
+                                Login
+                            </button>
+                            <button type="reset"
+                                    class="btn btn-secondary">
+                                Reset
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+        <p class="mb-0">© 2026 Student Portal</p>
+    </footer>
+</body>
+</html>

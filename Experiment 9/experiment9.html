@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f5f9;
+        }
+        header {
+            background-color: #234e70;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #16324f;
+            padding: 12px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            padding: 20px;
+        }
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+        button {
+            background-color: #234e70;
+            color: white;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #16324f;
+        }
+        input {
+            padding: 8px;
+            margin: 8px 0;
+        }
+        footer {
+            background-color: #16324f;
+            color: white;
+            text-align: center;
+            padding: 12px;
+        }
+        #message {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Chitkara University Student Portal</h1>
+        <p>Academics</p>
+    </header>
+    <nav>
+        <a href="#dashboard">Dashboard |</a>
+        <a href="#courses">Courses |</a>
+        <a href="#notices">Notices |</a>
+        <a href="#login">Login</a>
+    </nav>
+    <main>
+        <section id="dashboard">
+            <h2>Welcome, Student!</h2>
+            <p>Welcome to your university portal.</p>
+            <button onclick="showMessage()">
+                View Profile
+            </button>
+        </section>
+        <section id="courses">
+            <h2>My Courses</h2>
+            <ul>
+                <li>Fundamentals of Computer Science</li>
+                <li>Linear Algebra And Calculus</li>
+                <li>Internet and Web Technology</li>
+            </ul>
+        </section>
+        <section id="notices">
+            <h2>College Notices</h2>
+            <p>CAT examinations will begin soon.</p>
+            <p>Submit assignments before your due deadline.</p>
+        </section>
+        <section id="login">
+            <h2>Student Login</h2>
+            <form onsubmit="loginStudent(event)">
+                <label for="username">Username:</label>
+                <br>
+                <input type="text"
+                       id="username"
+                       required>
+                <br>
+                <label for="password">Password:</label>
+                <br>
+                <input type="password"
+                       id="password"
+                       required>
+                <br><br>
+                <button type="submit">
+                    Login
+                </button>
+                <button type="reset">
+                    Clear
+                </button>
+            </form>
+            <p id="message"></p>
+        </section>
+    </main>
+    <footer>
+        <p>2026 Chitkara University</p>
+    </footer>
+</body>
+</html>
+

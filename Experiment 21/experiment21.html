@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Annual College Fest</h1>
+        <p>Celebrate Talent and Creativity</p>
+    </header>
+    <nav>
+        <a href="#events">Events</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#video">Highlights</a>
+    </nav>
+    <main>
+        <section id="events">
+            <h2>Upcoming Events</h2>
+
+            <div class="event-container">
+                <article class="event-card">
+                    <h3>Dance Competition</h3>
+                    <p>Show your dancing talent.</p>
+                </article>
+                <article class="event-card">
+                    <h3>Music Competition</h3>
+                    <p>Enjoy music and performances.</p>
+                </article>
+                <article class="event-card">
+                    <h3>Art Competition</h3>
+                    <p>Show your creativity.</p>
+                </article>
+            </div>
+        </section>
+        <section id="gallery">
+            <h2>Event Gallery</h2>
+            <div class="gallery">
+                <picture>
+                    <source srcset="dance.webp" type="image/webp">
+                    <img src="dance.jpg"
+                         alt="Students performing dance"
+                         width="600"
+                         height="400"
+                         loading="lazy">
+                </picture>
+                <picture>
+                    <source srcset="music.webp" type="image/webp">
+                    <img src="music.jpg"
+                         alt="Students performing music"
+                         width="600"
+                         height="400"
+                         loading="lazy">
+                </picture>
+            </div>
+        </section>
+        <section id="video">
+            <h2>Event Highlights</h2>
+
+            <video controls
+                   preload="metadata"
+                   poster="event-poster.jpg"
+                   width="600">
+                <source src="event.mp4" type="video/mp4">
+                Your browser does not support video playback.
+            </video>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Chitkara University</p>
+    </footer>
+</body>
+</html>

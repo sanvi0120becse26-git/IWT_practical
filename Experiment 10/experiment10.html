@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Student Portal 2.0</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f5f9;
+            color: #222;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #234e70;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #16324f;
+            padding: 15px;
+        }
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+        }
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible {
+            outline: 3px solid orange;
+            outline-offset: 3px;
+        }
+        main {
+            padding: 20px;
+        }
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input {
+            padding: 10px;
+            width: 90%;
+            max-width: 350px;
+        }
+        button {
+            background-color: #234e70;
+            color: white;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #16324f;
+        }
+        #feedback {
+            color: #176b32;
+            font-weight: bold;
+        }
+        footer {
+            background-color: #16324f;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Chitkara University Student Portal</h1>
+        <p>Your Academic Dashboard</p>
+        <img src="college.jpg"
+             alt="Main building of Chitkara University"
+             width="300">
+    </header>
+    <nav "Main navigation">
+        <a href="#dashboard">Dashboard</a>
+        <a href="#courses">Courses</a>
+        <a href="#notices">Notices</a>
+        <a href="#login">Login</a>
+    </nav>
+    <main id="main-content">
+        <section id="dashboard">
+            <h2>Student Dashboard</h2>
+            <p>Welcome to your college portal. </p>
+            <button type="button"
+                    onclick="showProfile()">
+                View Profile
+            </button>
+        </section>
+        <section id="courses">
+            <h2>My Courses</h2>
+            <ul>
+                <li>Fundamentals of Computer Science</li>
+                <li>Linear Algebra And Calculus</li>
+                <li>Internet and Web Technology</li>
+            </ul>
+        </section>
+        <section id="notices">
+            <h2>College Notices</h2>
+            <article>
+                <h3>Examination Notice</h3>
+                <p>CAT examinations will begin soon. </p>
+            </article>
+            <article>
+                <h3>Assignment Notice</h3>
+                <p>Submit assignments before the due deadline.</p>
+            </article>
+        </section>
+        <section id="login">
+            <h2>Student Login</h2>
+            <form onsubmit="loginStudent(event)">
+                <label for="username">
+                    Username:
+                </label>
+                <input type="text"
+                       id="username"
+                       name="username"
+                       autocomplete="username"
+                       required
+                </p>
+                <label for="password">
+                    Password:
+                </label>
+                <input type="password"
+                       id="password"
+                       name="password"
+                       autocomplete="current-password"
+                       required>
+                <br>
+                <button type="submit">
+                    Login
+                </button>
+                <button type="reset">
+                    Clear
+                </button>
+            </form>
+            <p id="feedback"
+               role="status"
+               aria-live="polite">
+            </p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy;Chitkara University</p>
+        <p>Contact: info@chitkara university.edu</p>
+    </footer>
+</body>
+</html>
+
+ 

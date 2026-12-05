@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Notice Board</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+        .notice {
+            background-color: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 70%;
+            border: 2px solid lightgray;
+            border-radius: 8px;
+        }
+        a:link {
+            color: blue;
+        }
+        a:visited {
+            color: purple;
+        }
+        a:hover {
+            color: red;
+        }
+        button:active {
+            background-color: darkblue;
+            color: white;
+        }
+        .notice h2::before {
+            content: "📢 ";
+        }
+        .notice h2::after {
+            content: " NEW";
+            color: red;
+            font-size: 14px;
+        }
+        button {
+            padding: 10px;
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>College Notice Board</h1>
+    <div class="notice">
+        <h2>Exam Notice</h2>
+        <p>Semester examinations will begin next month.</p>
+        <a href="#">Read More</a>
+        <br><br>
+        <button>View Notice</button>
+    </div>
+    <div class="notice">
+        <h2>Sports Event</h2>
+        <p>Annual sports activities will be conducted soon.</p>
+        <a href="#">Read More</a>
+        <br><br>
+        <button>View Notice</button>
+    </div>
+</body>
+</html>
